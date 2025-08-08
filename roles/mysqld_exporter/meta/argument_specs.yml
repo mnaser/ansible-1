@@ -36,6 +36,8 @@ argument_specs:
       mysqld_exporter_socket:
         description: "The target MySQL unix socket"
         default: "/run/mysqld/mysqld.sock"
+      mysqld_exporter_tls:
+        description: "TLS mode for MySQL connection (true, false, preferred, skip-verify)"
       mysqld_exporter_username:
         description: "The username for MySQL login"
         default: "exporter"

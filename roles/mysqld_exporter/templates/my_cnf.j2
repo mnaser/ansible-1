@@ -8,3 +8,6 @@ port={{ mysqld_exporter_port }}
 {% elif mysqld_exporter_socket is defined %}
 socket={{ mysqld_exporter_socket }}
 {% endif %}
+{% if mysqld_exporter_tls is defined %}
+tls={{ mysqld_exporter_tls }}
+{% endif %}
